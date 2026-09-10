@@ -44,6 +44,12 @@
       <p>{{ $researchPage.Plain | truncate 280 }}</p>
       <a class="button" href="{{ relURL "research/" }}">Read Study Details</a>
     </div>
+    {{ range where $researchPage.Params.cards "title" "Research Team" }}
+      <div class="task-card task-card--spaced">
+        <h3>{{ .title }}</h3>
+        <div class="markdown-content">{{ .text | markdownify }}</div>
+      </div>
+    {{ end }}
   </section>
 
   <section class="section-panel" id="how">

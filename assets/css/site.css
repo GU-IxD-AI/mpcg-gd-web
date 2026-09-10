@@ -408,6 +408,16 @@ h3 {
   gap: 36px;
 }
 
+.research-layout {
+  align-items: start;
+}
+
+.side-card-stack {
+  display: grid;
+  gap: 18px;
+  align-self: start;
+}
+
 .fact-list {
   display: grid;
   gap: 14px;
@@ -460,6 +470,10 @@ h3 {
 .task-card {
   margin-top: 28px;
   padding: clamp(22px, 4vw, 36px);
+}
+
+.task-card--spaced {
+  margin-top: 18px;
 }
 
 .task-card ul {

@@ -7,15 +7,19 @@
     <h1>{{ .Title }}</h1>
     <div class="lead markdown-content">{{ .Params.intro | markdownify }}</div>
   </section>
-  <section class="section-panel split">
+  <section class="section-panel split research-layout">
     <div>
       <h2>{{ .Params.taskTitle }}</h2>
       <div class="markdown-content">{{ .Content }}</div>
       <a class="button email-link" href="{{ relURL "contact/" }}" data-local="{{ $emailLocal }}" data-domain="{{ $emailDomain }}" data-subject="{{ .Params.emailSubject }}">{{ .Params.button }}</a>
     </div>
-    <div class="task-card">
-      <h3>Questions?</h3>
-      <div class="markdown-content">{{ "Contact the Paravida team if you want to ask about eligibility, consent, timing, or the device requirements when registering interest." | markdownify }}</div>
+    <div class="side-card-stack">
+      {{ range .Params.cards }}
+        <div class="task-card">
+          <h3>{{ .title }}</h3>
+          <div class="markdown-content">{{ .text | markdownify }}</div>
+        </div>
+      {{ end }}
     </div>
   </section>
 {{ end }}

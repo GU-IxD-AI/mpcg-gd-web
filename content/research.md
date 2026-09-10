@@ -7,6 +7,11 @@ taskTitle: "Your Task"
 button: "Participate!"
 email: "study@interactions.se"
 emailSubject: "Paravida: Join Study"
+cards:
+  - title: "Research Team"
+    text: "The study is conducted as part of a research collaboration between [Dr. S.E.Gaudl](https://www.gu.se/en/about/find-staff/swengaudl) (University of Gothenburg), [Dr. G.Wallner](https://www.jku.at/en/institute-of-computer-graphics/about-us/team/guenter-wallner/) (Johannes Kepler University Linz) and [Dr. M.J.Nelson](https://www.american.edu/cas/faculty/mnelson.cfm) (American University Washington, DC)."
+  - title: "Questions?"
+    text: "Contact the Paravida team if you want to ask about eligibility, consent, timing, or the device requirements when registering interest."
 ---
 
 Participants will install Paravida, play a short set of included games, then use the design panel to adjust rules such as scoring, movement, difficulty, timing, and win conditions. THe main task is to explore the design space and creating casual games you like or think somebody else would like.

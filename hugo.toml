@@ -5,7 +5,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
   description = "Press, research participation, privacy, and contact information for Paravida, a casual game design app."
-  appStoreURL = "https://apps.apple.com/app/paravida"
+  appStoreURL = "https://apps.apple.com/us/app/paravida/id6834589329"
   contactEmail = "paravida@example.com"
 
 [module]
